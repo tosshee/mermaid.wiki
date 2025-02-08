@@ -16,7 +16,4 @@ C4Context
     }
   }
 ```
-  on_prem_server -> on_prem_vpn_gw : "Encrypted VPN Tunnel"
-  on_prem_vpn_gw -> aws_vpg : "IPSec VPN Connection"
-  aws_vpg -> ec2_instance : "Private Network Traffic"
 
