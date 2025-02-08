@@ -2,9 +2,10 @@
 C4Context
 title On-Premises to AWS via Direct Connect
 
-Person(on_prem_server, "On-Prem Server", "Application needing access to AWS")
+
 
 Enterprise_Boundary(on_prem, "On-Premises Network") {
+    System(on_prem_server, "On-Prem Server", "Application needing access to AWS")
     System(on_prem_dx_gw, "Customer Router (DX Gateway)", "On-prem router connected to AWS Direct Connect")
 }
 
