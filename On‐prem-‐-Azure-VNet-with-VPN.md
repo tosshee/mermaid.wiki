@@ -2,9 +2,10 @@
 C4Context
 title On-Premises to Azure via VPN
 
-Person(on_prem_server, "On-Prem Server", "Application needing access to Azure")
+
 
 Enterprise_Boundary(on_prem, "On-Premises Network") {
+    System(on_prem_server, "On-Prem Server", "Application needing access to Azure")
     System(on_prem_vpn_gw, "Customer VPN Gateway", "On-prem VPN device handling secure tunnel")
 }
 
