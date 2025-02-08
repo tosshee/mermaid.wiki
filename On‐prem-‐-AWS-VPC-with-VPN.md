@@ -2,9 +2,10 @@
 C4Context
 title On-Premises to AWS VPN Architecture
 
-Person(on_prem_server, "On-Prem Server", "Application needing access to AWS")
+
 
 Enterprise_Boundary(on_prem, "On-Premises Network") {
+    System(on_prem_server, "On-Prem Server", "Application needing access to AWS")   
     System(on_prem_vpn_gw, "Customer Gateway (CGW)", "On-prem VPN device handling secure tunnel")
 }
 
