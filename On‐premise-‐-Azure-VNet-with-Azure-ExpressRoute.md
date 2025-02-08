@@ -2,9 +2,10 @@
 C4Context
 title On-Premises to Azure via ExpressRoute
 
-Person(on_prem_server, "On-Prem Server", "Application needing access to Azure")
 
 Enterprise_Boundary(on_prem, "On-Premises Network") {
+    System(on_prem_server, "On-Prem Server", "Application needing access to Azure")
+
     System(on_prem_er_gw, "Customer Router (ExpressRoute Gateway)", "On-prem router connected to Azure ExpressRoute")
 }
 
